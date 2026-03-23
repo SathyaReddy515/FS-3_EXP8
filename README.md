@@ -62,7 +62,7 @@ com.example.restapi
 
 ---
 ### Application Running
-![App Screenshot](./Images/Application_start.png)
+![App Screenshot](./Images/Application_Start.png)
 
 ---
 ## 🌐 REST API Endpoints
