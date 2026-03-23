@@ -61,7 +61,10 @@ com.example.restapi
 - Base URL: `/api/students`
 
 ---
+### Application Running
+![App Screenshot](./Images/Application_start.png)
 
+---
 ## 🌐 REST API Endpoints
 
 ### 🔹 1. Get All Students
